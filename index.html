@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Calculator Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+<button id="themeToggle">🌙</button>
+
+<!-- Stars for dark mode -->
+<div class="stars"></div>
+
+<!-- HOME -->
+<div class="home" id="home">
+    <div class="home-header">
+    <h1>Nebula<span>Calc</span></h1>
+    <p>Next-Gen Basic & Scientific Calculations</p>
+
+    <div class="features">
+        <span>⚡ Fast</span>
+        <span>🧮 Smart</span>
+        <span>🌙 Dark Mode</span>
+    </div>
+</div>
+
+    <div class="open-box" id="openBasic">Open Basic Calculator</div>
+    <div class="open-box" id="openScientific">Open Scientific Calculator</div>
+</div>
+
+<!-- BASIC CALCULATOR -->
+<div class="calculator hidden" id="basicCalc">
+    <button class="back-btn">⬅ Home</button>
+    <input id="basicDisplay" disabled>
+
+    <div class="buttons">
+        <button>7</button><button>8</button><button>9</button><button class="op">÷</button>
+        <button>4</button><button>5</button><button>6</button><button class="op">×</button>
+        <button>1</button><button>2</button><button>3</button><button class="op">−</button>
+        <button>0</button><button>.</button><button class="equal">=</button><button class="op">+</button>
+        <button class="clear">AC</button><button class="del">DEL</button>
+    </div>
+</div>
+
+<!-- SCIENTIFIC CALCULATOR -->
+<div class="calculator hidden" id="sciCalc">
+    <button class="back-btn">⬅ Home</button>
+    <input id="sciDisplay" disabled>
+
+    <div class="buttons">
+        <button>7</button><button>8</button><button>9</button><button class="op">÷</button>
+        <button>4</button><button>5</button><button>6</button><button class="op">×</button>
+        <button>1</button><button>2</button><button>3</button><button class="op">−</button>
+        <button>0</button><button>.</button><button class="equal">=</button><button class="op">+</button>
+
+        <button class="func">sin</button><button class="func">cos</button>
+        <button class="func">tan</button><button class="func">log</button>
+        <button class="func">√</button><button class="func">^</button>
+
+        <button class="clear">AC</button><button class="del">DEL</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
